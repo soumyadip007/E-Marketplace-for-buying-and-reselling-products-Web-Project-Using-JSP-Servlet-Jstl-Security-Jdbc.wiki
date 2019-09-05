@@ -1,4 +1,4 @@
-# #Spring & Hibernte (Codes & Projects)
+# Spring & Hibernte (Codes & Projects)
 
 - [Spring-Core-XML-Data-Dependency-BeanScope-BeanLifecycle](https://github.com/soumyadip007/Spring-Core-XML-Data-Dependency-BeanScope-BeanLifecycle)
 
