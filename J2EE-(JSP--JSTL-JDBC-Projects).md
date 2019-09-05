@@ -1,4 +1,4 @@
-# #J2EE (JSP/Servlet/JSTL/JDBC Projects)
+# J2EE (JSP/Servlet/JSTL/JDBC Projects)
 
 - [E-Market Place OLX-Clone](https://github.com/soumyadip007/E-Marketplace-for-buying-and-reselling-products-Web-Project-Using-JSP-Servlet-Jstl-Security-Jdbc)
 
